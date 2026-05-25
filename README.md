@@ -2,9 +2,12 @@
 
 A polished single-page habit tracker built with **React + Vite + plain CSS**. Track daily habits, view weekly progress in a grid layout, and build consistency with streak counters.
 
+🔗 **Live Demo:** [https://habit-tracker-beta-six-16.vercel.app](https://habit-tracker-beta-six-16.vercel.app/)
+
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite)
 ![CSS](https://img.shields.io/badge/CSS-Plain-264de4?logo=css3)
+[![Vercel](https://img.shields.io/badge/Deployed-Vercel-000?logo=vercel)](https://habit-tracker-beta-six-16.vercel.app/)
 
 ---
 
